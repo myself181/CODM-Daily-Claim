@@ -1,0 +1,43 @@
+{
+  "player_id": "7427905417379774466",
+  "region": "auto",
+  "country_guess": "IN",
+  "profile": {
+    "username": "De\u00e2th_Marshal",
+    "shortId": "9A7QPX",
+    "picUrl": "https://lh3.googleusercontent.com/a/ACg8ocIqKVxVU5fc6uVaQuOXGiNCPCukwhNHc7AX_Vor-58cxbCaBQ=s96-c",
+    "levelImage": "https://cdn1.codashop.com/S/content/webstore/codm/images/icon_playerlevel.png",
+    "rank": "Legendary",
+    "rankImage": "https://cdn1.codashop.com/S/content/webstore/codm/images/icon_pvp_ranking_7_rating_1.png"
+  },
+  "resolved": {
+    "region": "sa",
+    "country": "IN"
+  },
+  "country": "IN",
+  "freebies": [
+    {
+      "skuId": "com.activision.callofduty.shooter.tier_1c_0_0",
+      "name": "DAILY GIFT",
+      "status": "PURCHASE_LIMIT_REACHED",
+      "buyUrl": "https://order-sa.codashop.com/claim-freebie-reward",
+      "remaining": 0,
+      "limit": 1,
+      "refreshRate": 86400.0,
+      "refreshAtUnix": 1797724799
+    },
+    {
+      "skuId": "com.activision.callofduty.webstore2_a_0_0",
+      "name": "FREE BACKPACK + CHARM",
+      "status": "PURCHASE_LIMIT_REACHED",
+      "buyUrl": "https://order-sa.codashop.com/claim-freebie-reward",
+      "remaining": 0,
+      "limit": 1,
+      "refreshRate": 8640000000.0,
+      "refreshAtUnix": 10437551999
+    }
+  ],
+  "ok": false,
+  "step": "select",
+  "error": "no claimable freebie: DAILY GIFT (PURCHASE_LIMIT_REACHED, remaining 0), FREE BACKPACK + CHARM (PURCHASE_LIMIT_REACHED, remaining 0)"
+}
